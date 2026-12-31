@@ -1,0 +1,10 @@
+A C 80
+B Math 91
+C C 75
+D C 83
+E Math 78
+F C 69
+G C 95
+H Math 99
+I Math 86
+J C 91
